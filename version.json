@@ -1,1 +1,1 @@
-{"version": "0.9.9", "base": "2", "files": {"mac": {"name": "lead-0.9.9.pck", "sha256": "55a6f64962aab2f93fe84781f42928dccfb10bbc640c099f07273a02fbfee0e6"}, "windows": {"name": "lead-0.9.9.pck", "sha256": "55a6f64962aab2f93fe84781f42928dccfb10bbc640c099f07273a02fbfee0e6"}}}
+{"version": "0.10.0", "base": "2", "files": {"mac": {"name": "lead-0.10.0.pck", "sha256": "6ddf050852946c50ea86077e41d0942d3b93382e018fd91e4c9e44879e2fa627"}, "windows": {"name": "lead-0.10.0.pck", "sha256": "6ddf050852946c50ea86077e41d0942d3b93382e018fd91e4c9e44879e2fa627"}}}
